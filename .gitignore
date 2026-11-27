@@ -1,0 +1,15 @@
+# Artefatos de build (PSPSDK)
+*.o
+*.elf
+*.prx
+*.SFO
+PARAM.SFO
+EBOOT.PBP
+
+# Metadados do Windows
+*:Zone.Identifier
+Thumbs.db
+desktop.ini
+
+# Wavetables (pack de terceiros, ~250 MB) — distribuir separadamente
+wavetables/
